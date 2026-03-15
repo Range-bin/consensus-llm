@@ -1,0 +1,112 @@
+[
+  {
+    "history": [
+      [
+        20.0,
+        80.0
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ],
+    "final_states": [
+      50.0,
+      50.0
+    ],
+    "rounds_to_converge": 1,
+    "personality_combination": [
+      "stubborn",
+      "suggestible"
+    ],
+    "run": 1
+  },
+  {
+    "history": [
+      [
+        20.0,
+        80.0
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ],
+    "final_states": [
+      50.0,
+      50.0
+    ],
+    "rounds_to_converge": 1,
+    "personality_combination": [
+      "stubborn",
+      "suggestible"
+    ],
+    "run": 2
+  },
+  {
+    "history": [
+      [
+        20.0,
+        80.0
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ],
+    "final_states": [
+      50.0,
+      50.0
+    ],
+    "rounds_to_converge": 1,
+    "personality_combination": [
+      "stubborn",
+      "suggestible"
+    ],
+    "run": 3
+  },
+  {
+    "history": [
+      [
+        20.0,
+        80.0
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ],
+    "final_states": [
+      50.0,
+      50.0
+    ],
+    "rounds_to_converge": 1,
+    "personality_combination": [
+      "stubborn",
+      "suggestible"
+    ],
+    "run": 4
+  },
+  {
+    "history": [
+      [
+        20.0,
+        80.0
+      ],
+      [
+        50.0,
+        50.0
+      ]
+    ],
+    "final_states": [
+      50.0,
+      50.0
+    ],
+    "rounds_to_converge": 1,
+    "personality_combination": [
+      "stubborn",
+      "suggestible"
+    ],
+    "run": 5
+  }
+]

@@ -1,0 +1,20 @@
+# configs/config.yaml
+# DeepSeek配置
+api_key: "sk-7e80f328bc3f4b8884a932590e2b8237"  # 替换为你的key
+base_url: "https://api.deepseek.com"
+model: "deepseek-chat"
+
+# 实验配置
+max_rounds: 10                # 最大协商轮数
+experiments_per_setting: 100   # 每组参数实验次数
+convergence_threshold: 0.1     # 收敛阈值
+use_api: false  # 是否使用API调用，false表示使用平均策略
+
+# 网络拓扑: fully_connected, ring, star, directed_line
+topology: "fully_connected"
+
+# 个性分布 [固执, 顺从, 无]
+personality_distribution: [0.2, 0.2, 0.6]  # 总和为1
+
+# 收敛阈值
+convergence_threshold: 0.1
